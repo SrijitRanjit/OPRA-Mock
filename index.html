@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OPRA Mock Test — 120 Q</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>OPRA Mock Test — 120 Questions</h1>
+    <div id="timer" class="card hidden"><strong>Time left:</strong> <span id="time">02:30:00</span></div>
+    <div id="app">
+      <div id="intro" class="card">
+        <p>This mock test uses a 120-question mixed dataset aligned to OPRA syllabus areas.</p>
+        <p><strong>Instructions:</strong> 150 minutes total. One question at a time. Choose an option and click Next. The timer starts when you click <em>Start Test</em>. When time runs out, the test will auto-submit.</p>
+        <button id="startBtn">Start Test</button>
+      </div>
+
+      <div id="quiz" class="card hidden">
+        <div id="progress">Question <span id="qnum">1</span> / <span id="total">120</span></div>
+        <div id="questionText"></div>
+        <div id="options"></div>
+        <div class="controls">
+          <button id="prevBtn" disabled>Previous</button>
+          <button id="nextBtn">Next</button>
+          <button id="finishBtn" class="danger hidden">Finish & Show Results</button>
+        </div>
+      </div>
+
+      <div id="results" class="card hidden">
+        <h2>Results</h2>
+        <div id="score"></div>
+        <button id="reviewBtn">Review Answers</button>
+        <button id="restartBtn">Restart</button>
+      </div>
+
+      <div id="review" class="card hidden">
+        <h2>Review</h2>
+        <div id="reviewList"></div>
+        <button id="closeReviewBtn">Close Review</button>
+      </div>
+    </div>
+
+    <footer>
+      <p>Data file: <a href="data.json" download>data.json</a></p>
+      <p>To host on GitHub Pages, upload all files to a repository and enable Pages from the main branch (or gh-pages branch).</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

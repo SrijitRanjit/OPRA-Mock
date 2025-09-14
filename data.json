@@ -1,0 +1,962 @@
+[
+  {
+    "Question": "The structure of penicillin contains which ring?",
+    "Option A": "Benzene",
+    "Option B": "Beta-lactam",
+    "Option C": "Cyclohexane",
+    "Option D": "Imidazole",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which route is fastest for systemic delivery?",
+    "Option A": "Oral",
+    "Option B": "Intravenous",
+    "Option C": "Topical",
+    "Option D": "Transdermal",
+    "Answer": "B"
+  },
+  {
+    "Question": "For Type 2 diabetes with eGFR <30 mL/min/1.73m², which oral agent is usually avoided?",
+    "Option A": "Metformin",
+    "Option B": "Insulin",
+    "Option C": "DPP-4 inhibitors",
+    "Option D": "Lifestyle only",
+    "Answer": "A"
+  },
+  {
+    "Question": "When dispensing lithium, monitoring should include:",
+    "Option A": "Serum lithium levels and renal/thyroid function",
+    "Option B": "Only blood pressure",
+    "Option C": "No monitoring required",
+    "Option D": "Only eye exam",
+    "Answer": "A"
+  },
+  {
+    "Question": "A child with acute otitis media is usually treated first-line with:",
+    "Option A": "Amoxicillin",
+    "Option B": "Ciprofloxacin oral in all cases",
+    "Option C": "Metronidazole only",
+    "Option D": "No therapy always",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which cell type is primarily responsible for antibody production?",
+    "Option A": "T lymphocytes",
+    "Option B": "B lymphocytes",
+    "Option C": "Neutrophils",
+    "Option D": "Macrophages",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which smoking cessation pharmacotherapies are first-line?",
+    "Option A": "NRT, varenicline, bupropion",
+    "Option B": "Insulin only",
+    "Option C": "Antibiotics",
+    "Option D": "Diazepam",
+    "Answer": "A"
+  },
+  {
+    "Question": "For uncomplicated urinary tract infection in non-pregnant adult women, which oral agent is commonly recommended?",
+    "Option A": "Nitrofurantoin",
+    "Option B": "Ciprofloxacin routinely",
+    "Option C": "Vancomycin",
+    "Option D": "Metronidazole",
+    "Answer": "A"
+  },
+  {
+    "Question": "First-line therapy for uncomplicated hypertension may include:",
+    "Option A": "ACE inhibitor, ARB, CCB, thiazide depending on patient",
+    "Option B": "High-dose NSAIDs",
+    "Option C": "Isotonic saline infusion",
+    "Option D": "Antipsychotics",
+    "Answer": "A"
+  },
+  {
+    "Question": "Initial anticoagulation for DVT may include:",
+    "Option A": "LMWH or DOACs depending on context",
+    "Option B": "Aspirin only",
+    "Option C": "No therapy until 6 months",
+    "Option D": "Topical creams only",
+    "Answer": "A"
+  },
+  {
+    "Question": "The chief extracellular cation is:",
+    "Option A": "Potassium",
+    "Option B": "Sodium",
+    "Option C": "Magnesium",
+    "Option D": "Calcium",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which process increases drug solubility via particle size reduction?",
+    "Option A": "Micronization",
+    "Option B": "Crystallization",
+    "Option C": "Polymerization",
+    "Option D": "Hydrogenation",
+    "Answer": "A"
+  },
+  {
+    "Question": "In heart failure with reduced ejection fraction (HFrEF), which drug classes reduce mortality?",
+    "Option A": "Beta-blockers, ACE inhibitors/ARBs, MRAs",
+    "Option B": "NSAIDs",
+    "Option C": "First-generation antihistamines",
+    "Option D": "Oral contraceptives",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which acid–base disorder is suggested by pH 7.25, PaCO2 60 mmHg, HCO3– 24 mmol/L?",
+    "Option A": "Metabolic acidosis",
+    "Option B": "Respiratory acidosis",
+    "Option C": "Metabolic alkalosis",
+    "Option D": "Respiratory alkalosis",
+    "Answer": "B"
+  },
+  {
+    "Question": "The main bond in DNA between nucleotides is:",
+    "Option A": "Phosphodiester",
+    "Option B": "Peptide",
+    "Option C": "Glycosidic",
+    "Option D": "Hydrogen",
+    "Answer": "A"
+  },
+  {
+    "Question": "Absolute bioavailability compares:",
+    "Option A": "AUC oral to AUC IV (same dose)",
+    "Option B": "Peak concentration only",
+    "Option C": "Cmax oral vs inhaled",
+    "Option D": "Half-life dependence",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which lubricant is commonly used in tablet manufacturing?",
+    "Option A": "Magnesium stearate",
+    "Option B": "Sodium hydroxide",
+    "Option C": "Ethanol",
+    "Option D": "Glucose",
+    "Answer": "A"
+  },
+  {
+    "Question": "Management of simple febrile seizure in child includes:",
+    "Option A": "Supportive care if brief and self-terminating",
+    "Option B": "Always neurosurgery",
+    "Option C": "Immediate antibiotics for all cases",
+    "Option D": "Long-term phenobarbital for every case",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which receptor type is primarily activated by salbutamol in asthma?",
+    "Option A": "β1-adrenergic",
+    "Option B": "β2-adrenergic",
+    "Option C": "α1-adrenergic",
+    "Option D": "Muscarinic M3",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which route generally bypasses first-pass hepatic metabolism?",
+    "Option A": "Oral",
+    "Option B": "Rectal (lower) / Sublingual / Intravenous",
+    "Option C": "Enteral feeding",
+    "Option D": "Gastric tube only",
+    "Answer": "B"
+  },
+  {
+    "Question": "What is the main functional group in benzocaine?",
+    "Option A": "Amine",
+    "Option B": "Ester",
+    "Option C": "Ketone",
+    "Option D": "Alcohol",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which process reduces microbial contamination in parenteral manufacture?",
+    "Option A": "Freeze-drying",
+    "Option B": "Sterilisation (e.g., autoclave)",
+    "Option C": "Adding preservatives only",
+    "Option D": "Light exposure",
+    "Answer": "B"
+  },
+  {
+    "Question": "In COPD, which therapy reduces exacerbations?",
+    "Option A": "LABA/LAMA ± inhaled corticosteroids in selected patients",
+    "Option B": "Oral opioids chronically",
+    "Option C": "Daily antibiotics for all patients",
+    "Option D": "Antihistamines only",
+    "Answer": "A"
+  },
+  {
+    "Question": "Treatment of mild hypoglycaemia in conscious patient:",
+    "Option A": "15–20 g quick carbohydrate and recheck in 15 min",
+    "Option B": "Inject insulin",
+    "Option C": "Drink water only",
+    "Option D": "Take metformin",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which vitamin is water-soluble?",
+    "Option A": "Vitamin A",
+    "Option B": "Vitamin D",
+    "Option C": "Vitamin C",
+    "Option D": "Vitamin E",
+    "Answer": "C"
+  },
+  {
+    "Question": "The pKa of aspirin is approximately:",
+    "Option A": "2.5",
+    "Option B": "3.5",
+    "Option C": "4.8",
+    "Option D": "5.5",
+    "Answer": "C"
+  },
+  {
+    "Question": "Which method assesses dissolution rate of tablets?",
+    "Option A": "Dissolution testing (USP apparatus)",
+    "Option B": "NMR spectroscopy",
+    "Option C": "Mass spectrometry",
+    "Option D": "pH titration only",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which technique measures particle size in suspensions?",
+    "Option A": "HPLC",
+    "Option B": "Laser diffraction",
+    "Option C": "X-ray crystallography",
+    "Option D": "pH meter",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which functional group is in benzylpenicillin?",
+    "Option A": "Beta-lactam",
+    "Option B": "Alcohol",
+    "Option C": "Ether",
+    "Option D": "Ketone",
+    "Answer": "A"
+  },
+  {
+    "Question": "Controlled-release formulations primarily aim to:",
+    "Option A": "Reduce dosing frequency",
+    "Option B": "Increase manufacturing cost only",
+    "Option C": "Make taste worse",
+    "Option D": "Increase peak-trough variability",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which molecule is chiral?",
+    "Option A": "Lactic acid",
+    "Option B": "Acetic acid",
+    "Option C": "Formic acid",
+    "Option D": "Methanol",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which anticoagulant is monitored by INR?",
+    "Option A": "Unfractionated heparin",
+    "Option B": "Warfarin",
+    "Option C": "Enoxaparin",
+    "Option D": "Dabigatran",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which vitamin deficiency causes scurvy?",
+    "Option A": "Vitamin A",
+    "Option B": "Vitamin C",
+    "Option C": "Vitamin D",
+    "Option D": "Vitamin K",
+    "Answer": "B"
+  },
+  {
+    "Question": "Increased anion gap metabolic acidosis suggests accumulation of:",
+    "Option A": "Bicarbonate",
+    "Option B": "Organic acids (e.g., lactate, ketoacids)",
+    "Option C": "Chloride",
+    "Option D": "Phosphate",
+    "Answer": "B"
+  },
+  {
+    "Question": "Liposomal formulations mainly improve:",
+    "Option A": "Taste of oral drugs",
+    "Option B": "Targeted delivery and reduce toxicity",
+    "Option C": "Drug’s pKa",
+    "Option D": "Tablet hardness",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which neurotransmitter is primarily decreased in Parkinson’s disease?",
+    "Option A": "Acetylcholine",
+    "Option B": "Dopamine",
+    "Option C": "Serotonin",
+    "Option D": "GABA",
+    "Answer": "B"
+  },
+  {
+    "Question": "A drug showing first-order degradation will have:",
+    "Option A": "Constant amount degraded per unit time",
+    "Option B": "Rate proportional to concentration",
+    "Option C": "Zero dependence on concentration",
+    "Option D": "Only occurs in solids",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which organism is gram-positive cocci in clusters and catalase positive?",
+    "Option A": "Streptococcus pneumoniae",
+    "Option B": "Staphylococcus aureus",
+    "Option C": "Escherichia coli",
+    "Option D": "Enterococcus faecalis",
+    "Answer": "B"
+  },
+  {
+    "Question": "Solubility increases when:",
+    "Option A": "Salt form is used for a weak base in acidic medium",
+    "Option B": "Lipid solubility is increased always",
+    "Option C": "pH is unchanged",
+    "Option D": "Crystalline form is more stable",
+    "Answer": "A"
+  },
+  {
+    "Question": "Insulin stimulates which process in liver?",
+    "Option A": "Glycogenolysis",
+    "Option B": "Gluconeogenesis",
+    "Option C": "Glycogen synthesis",
+    "Option D": "Lipolysis",
+    "Answer": "C"
+  },
+  {
+    "Question": "Which formulation is designed to avoid gastric acid degradation and release drug in intestine?",
+    "Option A": "Immediate-release tablet",
+    "Option B": "Enteric-coated tablet",
+    "Option C": "Sublingual film",
+    "Option D": "Effervescent tablet",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which cell mediates type IV hypersensitivity?",
+    "Option A": "B cells",
+    "Option B": "T cells (particularly Th1)",
+    "Option C": "Neutrophils",
+    "Option D": "Eosinophils",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which disintegration mechanism is most common for immediate-release tablets?",
+    "Option A": "Wicking and swelling",
+    "Option B": "Osmosis only",
+    "Option C": "Enzymatic digestion",
+    "Option D": "Photolysis",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which of the following is an alkaloid?",
+    "Option A": "Morphine",
+    "Option B": "Glucose",
+    "Option C": "Cholesterol",
+    "Option D": "Aspirin",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which factor increases dissolution rate of a tablet?",
+    "Option A": "Decreasing surface area",
+    "Option B": "Using larger particle sizes",
+    "Option C": "Adding disintegrant to formulation",
+    "Option D": "Increasing crystallinity",
+    "Answer": "C"
+  },
+  {
+    "Question": "Which solvent property most influences solubility of a polar drug?",
+    "Option A": "Dielectric constant of solvent",
+    "Option B": "Surface tension only",
+    "Option C": "Viscosity only",
+    "Option D": "Optical rotation",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which of these is a disaccharide?",
+    "Option A": "Sucrose",
+    "Option B": "Glucose",
+    "Option C": "Fructose",
+    "Option D": "Galactose",
+    "Answer": "A"
+  },
+  {
+    "Question": "An IgE-mediated allergic reaction typically involves:",
+    "Option A": "Type I hypersensitivity",
+    "Option B": "Type II hypersensitivity",
+    "Option C": "Type III hypersensitivity",
+    "Option D": "Type IV hypersensitivity",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which medication reduces thyroid hormone synthesis?",
+    "Option A": "Levothyroxine",
+    "Option B": "Carbimazole/methimazole",
+    "Option C": "Propranolol only",
+    "Option D": "Insulin",
+    "Answer": "B"
+  },
+  {
+    "Question": "Emergency treatment for anaphylaxis includes:",
+    "Option A": "IM adrenaline as first-line",
+    "Option B": "Oral antihistamine only",
+    "Option C": "IV antibiotics only",
+    "Option D": "Observe only",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which bond type stabilizes protein secondary structure?",
+    "Option A": "Hydrogen",
+    "Option B": "Ionic",
+    "Option C": "Covalent",
+    "Option D": "Disulfide",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which solvent is polar aprotic?",
+    "Option A": "Methanol",
+    "Option B": "Acetone",
+    "Option C": "DMSO",
+    "Option D": "Water",
+    "Answer": "C"
+  },
+  {
+    "Question": "Which neurotransmitter is increased by SSRIs?",
+    "Option A": "Dopamine",
+    "Option B": "Serotonin",
+    "Option C": "Norepinephrine",
+    "Option D": "GABA",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which inhaled bronchodilator is a short-acting β2 agonist?",
+    "Option A": "Salmeterol",
+    "Option B": "Salbutamol",
+    "Option C": "Tiotropium",
+    "Option D": "Theophylline",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which of the following is a tertiary amine?",
+    "Option A": "Lidocaine",
+    "Option B": "Atropine",
+    "Option C": "Morphine",
+    "Option D": "Sertraline",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which of the following is a granulomatous disease?",
+    "Option A": "Rheumatoid arthritis",
+    "Option B": "Tuberculosis",
+    "Option C": "Viral hepatitis",
+    "Option D": "Type 1 diabetes",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which analgesic is preferred in severe pain in palliative care when strong opioid required?",
+    "Option A": "Morphine (titrated)",
+    "Option B": "Paracetamol only",
+    "Option C": "NSAIDs only",
+    "Option D": "No analgesic",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which lab value best indicates renal excretory function?",
+    "Option A": "ALT",
+    "Option B": "AST",
+    "Option C": "Serum creatinine",
+    "Option D": "Troponin",
+    "Answer": "C"
+  },
+  {
+    "Question": "Which functional group is present in paracetamol?",
+    "Option A": "Alcohol",
+    "Option B": "Amide",
+    "Option C": "Ether",
+    "Option D": "Ketone",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which antibiotics require therapeutic drug monitoring?",
+    "Option A": "Vancomycin and aminoglycosides",
+    "Option B": "Amoxicillin",
+    "Option C": "Erythromycin only",
+    "Option D": "All macrolides routinely",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which property improves permeability across lipid membranes?",
+    "Option A": "High ionisation at physiological pH",
+    "Option B": "High lipophilicity",
+    "Option C": "High molecular weight",
+    "Option D": "Large polar surface area",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which sterilisation method is suitable for heat-sensitive liquids?",
+    "Option A": "Autoclaving",
+    "Option B": "Filtration through 0.22 µm filter",
+    "Option C": "Dry heat sterilisation",
+    "Option D": "Boiling",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which electrolyte abnormality is most likely with chronic vomiting?",
+    "Option A": "Hyperkalaemia",
+    "Option B": "Hypokalaemia",
+    "Option C": "Hyperphosphataemia",
+    "Option D": "Hyponatraemia (always)",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which hormone increases blood glucose concentration?",
+    "Option A": "Insulin",
+    "Option B": "Glucagon",
+    "Option C": "Aldosterone",
+    "Option D": "PTH",
+    "Answer": "B"
+  },
+  {
+    "Question": "A raised troponin I concentration is most specific for:",
+    "Option A": "Heart failure",
+    "Option B": "Myocardial infarction",
+    "Option C": "Pulmonary embolism",
+    "Option D": "Renal failure",
+    "Answer": "B"
+  },
+  {
+    "Question": "Aspirin inhibits which enzyme?",
+    "Option A": "COX-1 and COX-2",
+    "Option B": "LOX",
+    "Option C": "ACE",
+    "Option D": "MAO",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which dosage form is intended for pulmonary delivery?",
+    "Option A": "Transdermal patch",
+    "Option B": "Metered-dose inhaler",
+    "Option C": "Sustained-release tablet",
+    "Option D": "Capsule",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which of the following drugs contains a carboxylic acid group?",
+    "Option A": "Ibuprofen",
+    "Option B": "Diazepam",
+    "Option C": "Loratadine",
+    "Option D": "Omeprazole",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which acid–base change occurs with hyperventilation?",
+    "Option A": "Respiratory acidosis",
+    "Option B": "Respiratory alkalosis",
+    "Option C": "Metabolic acidosis",
+    "Option D": "Metabolic alkalosis",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which bond type is found in a peptide?",
+    "Option A": "Amide",
+    "Option B": "Ether",
+    "Option C": "Ester",
+    "Option D": "Thioether",
+    "Answer": "A"
+  },
+  {
+    "Question": "A neutrophil predominance in a blood film usually indicates:",
+    "Option A": "Viral infection",
+    "Option B": "Parasitic infection",
+    "Option C": "Acute bacterial infection",
+    "Option D": "Allergic reaction",
+    "Answer": "C"
+  },
+  {
+    "Question": "Normal arterial oxygen saturation at sea level on room air is approximately:",
+    "Option A": "75%",
+    "Option B": "85%",
+    "Option C": "95%",
+    "Option D": "100%",
+    "Answer": "C"
+  },
+  {
+    "Question": "Which sign is characteristic of appendicitis?",
+    "Option A": "Right upper quadrant pain",
+    "Option B": "McBurney’s point tenderness",
+    "Option C": "Left lower quadrant pain",
+    "Option D": "Epigastric pain relieved by antacid",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which of the following is a strong acid?",
+    "Option A": "HCl",
+    "Option B": "CH3COOH",
+    "Option C": "HF",
+    "Option D": "NH3",
+    "Answer": "A"
+  },
+  {
+    "Question": "HIV infects which primary cell type?",
+    "Option A": "Neutrophils",
+    "Option B": "CD4+ T lymphocytes",
+    "Option C": "B lymphocytes",
+    "Option D": "Red blood cells",
+    "Answer": "B"
+  },
+  {
+    "Question": "Standard H. pylori triple therapy includes:",
+    "Option A": "PPI + clarithromycin + amoxicillin/metronidazole",
+    "Option B": "Antifungal agents",
+    "Option C": "Insulin only",
+    "Option D": "Vitamin C",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which drug class increases fall risk in elderly?",
+    "Option A": "Benzodiazepines and sedative-hypnotics",
+    "Option B": "Paracetamol",
+    "Option C": "Topical emollients",
+    "Option D": "Eye drops only",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which parameter describes fraction of drug absorbed into systemic circulation?",
+    "Option A": "Bioavailability",
+    "Option B": "Partition coefficient",
+    "Option C": "Dissolution time",
+    "Option D": "Viscosity",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which vaccinations are commonly recommended for adults ≥65?",
+    "Option A": "Influenza annually and pneumococcal as indicated",
+    "Option B": "Only childhood vaccines matter",
+    "Option C": "Yellow fever for everyone",
+    "Option D": "No vaccines recommended",
+    "Answer": "A"
+  },
+  {
+    "Question": "The molecular weight of paracetamol is approximately:",
+    "Option A": "151 g/mol",
+    "Option B": "180 g/mol",
+    "Option C": "194 g/mol",
+    "Option D": "120 g/mol",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which polymer is commonly used for sustained-release matrices?",
+    "Option A": "Hydroxypropyl methylcellulose (HPMC)",
+    "Option B": "Sodium chloride",
+    "Option C": "Acetone",
+    "Option D": "Ethanol",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which organ produces albumin?",
+    "Option A": "Kidney",
+    "Option B": "Liver",
+    "Option C": "Pancreas",
+    "Option D": "Spleen",
+    "Answer": "B"
+  },
+  {
+    "Question": "First-line for mild dehydration in infants is:",
+    "Option A": "Oral rehydration solution (ORS)",
+    "Option B": "Immediate IV fluids always",
+    "Option C": "High-sugar drinks only",
+    "Option D": "No fluid",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which reaction is used to make soap from fats?",
+    "Option A": "Saponification",
+    "Option B": "Hydrogenation",
+    "Option C": "Esterification",
+    "Option D": "Oxidation",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which of the following is an example of an aromatic amine?",
+    "Option A": "Aniline",
+    "Option B": "Ethanol",
+    "Option C": "Acetone",
+    "Option D": "Benzene",
+    "Answer": "A"
+  },
+  {
+    "Question": "For suspected opioid overdose, give:",
+    "Option A": "Naloxone and call emergency services if respiratory depression",
+    "Option B": "Flumazenil only",
+    "Option C": "Aspirin only",
+    "Option D": "Wait and observe at home",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which antiepileptic has high teratogenic risk and is often avoided in pregnancy?",
+    "Option A": "Carbamazepine",
+    "Option B": "Valproate",
+    "Option C": "Lamotrigine",
+    "Option D": "Levetiracetam",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which enzyme converts angiotensin I to angiotensin II?",
+    "Option A": "ACE",
+    "Option B": "Renin",
+    "Option C": "Aldosterone synthase",
+    "Option D": "Chymase",
+    "Answer": "A"
+  },
+  {
+    "Question": "Opioid-induced constipation management includes:",
+    "Option A": "Laxatives and lifestyle measures; consider opioid antagonists if refractory",
+    "Option B": "Stop all fluids",
+    "Option C": "High-dose opioids only",
+    "Option D": "No management needed",
+    "Answer": "A"
+  },
+  {
+    "Question": "What is the mechanism of action of metformin?",
+    "Option A": "Stimulates insulin release",
+    "Option B": "Decreases hepatic gluconeogenesis",
+    "Option C": "Inhibits SGLT2",
+    "Option D": "Blocks DPP-4",
+    "Answer": "B"
+  },
+  {
+    "Question": "Outpatient empiric therapy for community-acquired pneumonia may include:",
+    "Option A": "Amoxicillin or doxycycline or macrolide per guidelines",
+    "Option B": "IV broad-spectrum antibiotics always",
+    "Option C": "Antivirals only always",
+    "Option D": "Topical antibiotics",
+    "Answer": "A"
+  },
+  {
+    "Question": "A 70-kg adult requires a loading dose: Vd=0.6 L/kg, target conc=10 mg/L. What is LD (mg)?",
+    "Option A": "420 mg",
+    "Option B": "600 mg",
+    "Option C": "70 mg",
+    "Option D": "120 mg",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which process removes air from parenteral vials before sealing?",
+    "Option A": "Lyophilisation",
+    "Option B": "Nitrogen purging",
+    "Option C": "Autoclaving",
+    "Option D": "Centrifugation",
+    "Answer": "B"
+  },
+  {
+    "Question": "For a penicillin-allergic patient with true anaphylaxis, which is an alternative for streptococcal pharyngitis?",
+    "Option A": "Amoxicillin",
+    "Option B": "Macrolide (e.g., azithromycin)",
+    "Option C": "Benzathine penicillin",
+    "Option D": "Doxycycline in children under 8",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which compound is used as an antacid?",
+    "Option A": "Al(OH)3",
+    "Option B": "NaCl",
+    "Option C": "MgSO4",
+    "Option D": "KBr",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which delivery system provides sustained release over days to weeks?",
+    "Option A": "Immediate-release tablet",
+    "Option B": "Osmotic pump (e.g., OROS)",
+    "Option C": "Sublingual tablet",
+    "Option D": "Effervescent tablet",
+    "Answer": "B"
+  },
+  {
+    "Question": "When counselling on high-dose opioids, pharmacist should mention:",
+    "Option A": "Risk of sedation, constipation, overdose, naloxone availability",
+    "Option B": "Use of rescue inhalers only",
+    "Option C": "Avoiding all food always",
+    "Option D": "No monitoring required",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which packaging prevents moisture ingress for hygroscopic drugs?",
+    "Option A": "Permeable paper",
+    "Option B": "Aluminium blister packs with desiccant",
+    "Option C": "Open jars",
+    "Option D": "Cloth wrapping",
+    "Answer": "B"
+  },
+  {
+    "Question": "Drug stability is most likely decreased by:",
+    "Option A": "Storing dry at low temperature",
+    "Option B": "Exposure to light and heat",
+    "Option C": "Use of antioxidants in formulation",
+    "Option D": "Proper pH buffering",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which element is found in all amino acids?",
+    "Option A": "Sulfur",
+    "Option B": "Nitrogen",
+    "Option C": "Phosphorus",
+    "Option D": "Chlorine",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which of the following is a polar covalent molecule?",
+    "Option A": "H2O",
+    "Option B": "O2",
+    "Option C": "N2",
+    "Option D": "Cl2",
+    "Answer": "A"
+  },
+  {
+    "Question": "NSAID counselling should include:",
+    "Option A": "GI bleed risk and consider PPI co-therapy in high risk",
+    "Option B": "No risks",
+    "Option C": "Always stop other medications",
+    "Option D": "Need for calcium only",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which enzyme system is chiefly involved in many drug–drug interactions via metabolism?",
+    "Option A": "CYP450 family (e.g., CYP3A4)",
+    "Option B": "Monoamine oxidase only",
+    "Option C": "Glucose-6-phosphatase",
+    "Option D": "Alkaline phosphatase",
+    "Answer": "A"
+  },
+  {
+    "Question": "The molecular formula of ibuprofen is:",
+    "Option A": "C13H18O2",
+    "Option B": "C9H8O4",
+    "Option C": "C8H9NO2",
+    "Option D": "C15H22O2",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which electrolyte disturbance is commonly seen with ACE inhibitors?",
+    "Option A": "Hypokalemia",
+    "Option B": "Hyperkalaemia",
+    "Option C": "Hyponatraemia",
+    "Option D": "Hypocalcaemia",
+    "Answer": "B"
+  },
+  {
+    "Question": "pH of solution affects drug ionisation and hence:",
+    "Option A": "Permeability and solubility",
+    "Option B": "Only color",
+    "Option C": "Only viscosity",
+    "Option D": "Boiling point only",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which type of isomerism is shown by glucose and galactose?",
+    "Option A": "Structural",
+    "Option B": "Stereoisomerism",
+    "Option C": "Geometrical",
+    "Option D": "Tautomers",
+    "Answer": "B"
+  },
+  {
+    "Question": "Which excipient is commonly used as a binder in tablets?",
+    "Option A": "Microcrystalline cellulose",
+    "Option B": "Sodium chloride",
+    "Option C": "Ethanol",
+    "Option D": "Acetic acid",
+    "Answer": "A"
+  },
+  {
+    "Question": "Patients on MAOI should avoid:",
+    "Option A": "Tyramine-rich foods to prevent hypertensive crisis",
+    "Option B": "Drinking water only",
+    "Option C": "Fruit only always",
+    "Option D": "All dairy products equally",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which parameter describes fraction of drug absorbed into systemic circulation?",
+    "Option A": "Bioavailability",
+    "Option B": "Partition coefficient only",
+    "Option C": "Dissolution time only",
+    "Option D": "Viscosity",
+    "Answer": "A"
+  },
+  {
+    "Question": "What is the main functional group in atenolol?",
+    "Option A": "Alcohol",
+    "Option B": "Amine",
+    "Option C": "Amide",
+    "Option D": "Ketone",
+    "Answer": "B"
+  },
+  {
+    "Question": "For ischemic stroke prevention in AF, anticoagulation decisions depend on:",
+    "Option A": "CHA2DS2-VASc score, bleeding risk and renal function",
+    "Option B": "Age only",
+    "Option C": "Gender only",
+    "Option D": "Aspirin is always enough",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which is a beta-lactam antibiotic?",
+    "Option A": "Cefalexin",
+    "Option B": "Amoxicillin",
+    "Option C": "Vancomycin",
+    "Option D": "Tetracycline",
+    "Answer": "B"
+  },
+  {
+    "Question": "The oxidation of ethanol produces:",
+    "Option A": "Acetaldehyde",
+    "Option B": "Acetic acid",
+    "Option C": "Methanol",
+    "Option D": "Formaldehyde",
+    "Answer": "A"
+  },
+  {
+    "Question": "The primary pacemaker of the heart is located in the:",
+    "Option A": "Atrioventricular node",
+    "Option B": "Purkinje fibers",
+    "Option C": "Sinoatrial node",
+    "Option D": "Bundle of His",
+    "Answer": "C"
+  },
+  {
+    "Question": "Fructose metabolism enters glycolysis mainly as:",
+    "Option A": "Fructose-1-phosphate → glyceraldehyde + DHAP",
+    "Option B": "Fructose-6-phosphate → FBP",
+    "Option C": "Fructose-2,6-bisphosphate → F6P",
+    "Option D": "Sucrose → glucose only",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which test best monitors warfarin therapy?",
+    "Option A": "INR",
+    "Option B": "APTT",
+    "Option C": "Platelet count",
+    "Option D": "Serum potassium",
+    "Answer": "A"
+  },
+  {
+    "Question": "What type of reaction converts an alcohol to an aldehyde?",
+    "Option A": "Oxidation",
+    "Option B": "Reduction",
+    "Option C": "Hydrolysis",
+    "Option D": "Esterification",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which reaction forms an ester?",
+    "Option A": "Esterification",
+    "Option B": "Saponification",
+    "Option C": "Hydrolysis",
+    "Option D": "Oxidation",
+    "Answer": "A"
+  },
+  {
+    "Question": "Which factor most affects transdermal absorption?",
+    "Option A": "Skin hydration and lipophilicity of drug",
+    "Option B": "Hair color",
+    "Option C": "Ambient noise",
+    "Option D": "Time of day only",
+    "Answer": "A"
+  }
+]
