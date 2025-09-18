@@ -46,7 +46,7 @@ function renderQuestion(idx){
   $('questionText').textContent = q.Question;
   const optionsDiv = $('options');
   optionsDiv.innerHTML = '';
-  ['A','B','C','D'].forEach(letter=>{
+  ['A','B','C','D', 'E'].forEach(letter=>{
     const btn = document.createElement('button');
     btn.textContent = letter + '. ' + q['Option ' + letter];
     btn.dataset.letter = letter;
@@ -86,17 +86,33 @@ function showResults(auto=false){
   }
 }
 
-function buildReview(){
+function buildReview() {
   const container = $('reviewList');
   container.innerHTML = '';
-  data.forEach((q, idx)=>{
+  data.forEach((q, idx) => {
     const div = document.createElement('div');
     div.className = 'item';
-    const user = answers[idx] || '<em>No answer</em>';
-    const correct = q.Answer;
-    const ok = (user && user.toUpperCase()===correct.toUpperCase());
-    div.innerHTML = `<div><strong>Q${idx+1}.</strong> ${q.Question}</div>
-      <div><small>Your answer: ${user} &nbsp; | &nbsp; Correct: ${correct} &nbsp; ${ok? '✅':'❌'}</small></div>`;
+
+    const userLetter = answers[idx]; // e.g. "B"
+    const correctLetter = q.Answer;  // e.g. "C"
+
+    // get answer text from data
+    const userText = userLetter ? q["Option " + userLetter] : "No answer";
+    const correctText = q["Option " + correctLetter];
+
+    const ok = userLetter && userLetter.toUpperCase() === correctLetter.toUpperCase();
+
+    div.innerHTML = `
+      <div><strong>Q${idx + 1}.</strong> ${q.Question}</div>
+      <div>
+        <small>
+          Your answer: ${userLetter || "None"} — ${userText} 
+          &nbsp; | &nbsp; 
+          Correct: ${correctLetter} — ${correctText} 
+          &nbsp; ${ok ? "✅" : "❌"}
+        </small>
+      </div>`;
+    
     container.appendChild(div);
   });
 }
