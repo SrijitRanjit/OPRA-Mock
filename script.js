@@ -1,7 +1,25 @@
 
+// async function loadData(){
+//   const res = await fetch('data.json');
+//   const data = await res.json();
+//   return data;
+// }
+
 async function loadData(){
-  const res = await fetch('data.json');
-  const data = await res.json();
+
+  const response = await fetch('https://docs.google.com/spreadsheets/d/e/2PACX-1vTC6efP1HY5MjRaLtaX3i1E_ZknEO6n56IE42EOamWokOpxQ7aWsOHXnyyN3KnKZMQZ186mDOrQIoC3/pub?output=csv'); // Replace this with your sheet's URL
+  const text = await response.text();
+
+  const rows = text.trim().split('\n').map(row => row.split(','));
+  const headers = rows[0].map(h => h.trim());
+  const data = rows.slice(1).map(row => {
+    const obj = {};
+    headers.forEach((header, i) => {
+      obj[header] = row[i]?.trim();
+    });
+    return obj;
+  });
+
   return data;
 }
 
