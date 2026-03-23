@@ -7,7 +7,7 @@
 
 async function loadData(){
 
-  const response = await fetch('https://docs.google.com/spreadsheets/d/e/2PACX-1vTC6efP1HY5MjRaLtaX3i1E_ZknEO6n56IE42EOamWokOpxQ7aWsOHXnyyN3KnKZMQZ186mDOrQIoC3/pub?output=csv'); // Replace this with your sheet's URL
+  const response = await fetch('https://docs.google.com/spreadsheets/d/e/2PACX-1vTC6efP1HY5MjRaLtaX3i1E_ZknEO6n56IE42EOamWokOpxQ7aWsOHXnyyN3KnKZMQZ186mDOrQIoC3/pub?output=csv'); 
   const text = await response.text();
 
   const rows = text.trim().split('\n').map(row => row.split(','));
